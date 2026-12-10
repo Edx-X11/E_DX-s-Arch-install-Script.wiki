@@ -1,0 +1,1 @@
+<sub>E_DX's Arch Install Script · [Repository](https://github.com/Edx-X11/E_DX-s-Arch-install-Script) · [Report a problem](https://github.com/Edx-X11/E_DX-s-Arch-install-Script/issues) · GPL-3.0</sub>
