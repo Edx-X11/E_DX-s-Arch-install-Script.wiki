@@ -18,6 +18,7 @@ One script that turns a fresh Arch Linux ISO into a riced **KDE Plasma** desktop
 | Install it | [[Installation]] |
 | Change the username, skip VR, pick a driver... | [[Options]] |
 | Know what it does with my GPU and audio | [[Hardware Detection]] |
+| See how it looks | [[Rice Preview]] |
 | Understand or change the look | [[Blood Moon Rice]] |
 | Play games, use VR, make VRChat content | [[Gaming, VR and VRChat]] |
 | Put the installer on its own boot USB | [[Custom ISO]] |

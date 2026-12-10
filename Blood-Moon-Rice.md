@@ -2,6 +2,8 @@
 
 A dusky rose-and-plum look for KDE Plasma 6, inspired by a blood-moon wallpaper.
 
+👀 **See it:** [[Rice Preview]]
+
 ## What you get
 
 - **Top bar** (floating): blood-moon app launcher, clock, moon-phase desktops **🌒 I · 🌓 II · 🌔 III · 🌕 IV**, now playing with a scrolling title and controls, system tray

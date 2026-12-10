@@ -7,6 +7,7 @@
 **Your system**
 - [[Hardware Detection]]
 - [[Blood Moon Rice]]
+- [[Rice Preview]]
 - [[Gaming, VR and VRChat|Gaming,-VR-and-VRChat]]
 
 **More**
